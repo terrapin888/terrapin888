@@ -129,7 +129,6 @@ I build LLM applications and AI agents, with focus on production-grade agent arc
 
 **Korea University** | Seoul, South Korea
 - B.S. in Electrical Engineering | March 2020 - February 2027 (Expected)
-- GPA: 3.83 / 4.5
 
 ---
 
